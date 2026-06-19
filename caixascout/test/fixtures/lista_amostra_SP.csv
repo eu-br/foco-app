@@ -1,0 +1,10 @@
+Caixa Economica Federal - Lista de Imoveis a Venda;;;;;;;;;;
+;;;;;;;;;;
+N° do imóvel;UF;Cidade;Bairro;Endereço;Preço;Valor de avaliação;Desconto;Descrição;Modalidade de venda;Link de acesso
+8444401234567;SP;São Paulo;Tatuapé;Rua Exemplo, 100, Apto 52;180.000,00;300.000,00;40,00;Apartamento, 58.40 de área privativa, 2 quarto(s), sala, cozinha. Imóvel desocupado. Permite financiamento habitacional. Permite utilização de FGTS.;2º Leilão SFI - Edital Único;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnOrigem=index&hdnimovel=8444401234567
+8444401234568;SP;Campinas;Centro;Av. Central, 2000, Casa;250.000,00;260.000,00;3,85;Casa, 120.00 de área total, 3 quarto(s). Imóvel ocupado. Venda em primeira praça. Não permite financiamento.;1º Leilão SFI - Edital Único;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401234568
+8444401234569;SP;Santos;Gonzaga;Rua do Mar, 45, Apto 31;95.000,00;140.000,00;32,14;Apartamento, 42.10 de área privativa, 1 quarto. Imóvel desocupado. Permite financiamento. Permite FGTS.;Venda Online;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401234569
+8444401234570;SP;Ribeirão Preto;Jardim Sumaré;Rua das Flores, 88;60.000,00;60.000,00;0,00;Terreno, 250.00 de área total. Situação de ocupação não informada.;Venda Direta Online;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401234570
+8444401234571;SP;Guarulhos;Vila Galvão;Rua Comercial, 12, Loja;320.000,00;400.000,00;20,00;Loja comercial, 80.00 de área. Imóvel ocupado.;Licitação Aberta;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401234571
+8444401234572;SP;São Paulo;Pinheiros;Rua Verde, 500, Apto 12;210.000,00;420.000,00;50,00;Apartamento, 70.00 de área privativa, 3 quarto(s). Imóvel desocupado. Permite financiamento habitacional e uso de FGTS.;2º Leilão SFI - Edital Único;https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401234572
+;;;;;;;;;;

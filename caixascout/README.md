@@ -34,6 +34,21 @@ npm run build        # typecheck + build de produção
 
 ---
 
+## Publicar online (Vercel) — URL pública em ~2 min
+
+O CaixaScout vive numa **subpasta** deste repo, então ele precisa de um projeto
+Vercel próprio (separado do Foco), apontando a *Root Directory* para `caixascout`.
+
+1. Em [vercel.com/new](https://vercel.com/new), importe o repositório `foco-app`.
+2. Em **Root Directory**, clique **Edit** e selecione `caixascout`.
+3. **Framework Preset:** Vite (detecta sozinho). Build `npm run build`, output `dist`.
+4. **Environment Variables:** *nenhuma* é obrigatória — sem elas o site sobe em
+   **MODO DEMO** (dados de amostra). Para dados reais, adicione
+   `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`.
+5. **Deploy.** Em ~90s você tem `https://caixascout-xxx.vercel.app`.
+
+Pushes futuros nesta branch re-deployam automaticamente.
+
 ## Subir com dados reais (Supabase)
 
 1. **Crie um projeto** em [app.supabase.com](https://app.supabase.com) (região São Paulo).
